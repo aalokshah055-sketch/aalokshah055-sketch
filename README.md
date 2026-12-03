@@ -1,16 +1,35 @@
-## Hi there 👋
+Alok Shah
 
-<!--
-**aalokshah055-sketch/aalokshah055-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a beginner developer passionate about programming, web development, and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+- Currently learning and improving my programming skills.
+- Interested in web and software development.
+- Enjoy exploring new technologies and solving problems.
+- Focused on learning through practical projects.
+
+Technologies & Skills
+
+- Web: HTML, CSS, JavaScript, PHP
+- Programming: C, C++, Java, Python
+- Database: MySQL
+
+Featured Projects
+
+- My Portfolio – A personal portfolio website.
+- Todo App – A simple task management application.
+
+Goals
+
+To continuously improve my development skills and build useful software projects.
+
+Connect
+
+- GitHub: "aalokshah055-sketch" (https://github.com/aalokshah055-sketch)
+
+---
+
+Learning every day. Building step by step.
